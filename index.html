@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Weather App</h1>
+      <p class="sub">Get real-time weather for any city</p>
+    </header>
+
+    <section class="search">
+      <input id="cityInput" placeholder="Enter city name (e.g. London)" aria-label="City name">
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section id="card" class="card hidden">
+      <div class="card-top">
+        <div>
+          <h2 id="cityName">—</h2>
+          <p id="description" class="muted">—</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="temp"><span id="temp">--</span><small>°C</small></div>
+        <div class="meta">
+          <p>Humidity: <span id="humidity">--</span>%</p>
+          <p>Wind: <span id="wind">--</span> m/s</p>
+        </div>
+      </div>
+      <p id="error" class="error"></p>
+    </section>
+
+    <p class="note">Tip: Get a free API key from OpenWeatherMap and add it to <code>js/script.js</code>.</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
